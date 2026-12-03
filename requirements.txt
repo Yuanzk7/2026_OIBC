@@ -1,0 +1,14 @@
+# 제출 모델을 만들 때 쓴 패키지 버전 (Python 3.12).
+# torch 는 CPU 판: pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cpu
+cdsapi==0.7.7
+eccodes==2.50.0
+h5py==3.16.0
+joblib==1.6.0
+numpy==2.3.5
+pandas==3.0.1
+pyarrow==25.0.1
+requests==2.34.2
+scikit-learn==1.9.1
+scipy==1.18.1
+threadpoolctl==3.7.0
+torch==2.14.1+cpu

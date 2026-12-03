@@ -1,0 +1,9 @@
+# 대회 자료 (저장소에 포함하지 않음)
+OIBC_2026_DATA/
+data/
+
+# 실행 결과·캐시
+submission/
+modules/*/cache/
+analysis/runs/
+__pycache__/
